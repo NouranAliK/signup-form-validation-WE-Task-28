@@ -22,7 +22,7 @@ function validationData(){
     }else if ( pass!=confirm){
          result.innerHTML="Passwords don't match";
         return false;
-    }}else{
+    }else{
     window.location.href = "success.html";
     return false;
 }
